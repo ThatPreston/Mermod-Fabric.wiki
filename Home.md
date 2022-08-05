@@ -4,6 +4,4 @@ This wiki contains up to date information about Mermod, including its crafting r
 ## Table of Contents
 - [Overview](https://github.com/ThatPreston/Mermod-Fabric/wiki/Overview)
 - [Crafting Recipes](https://github.com/ThatPreston/Mermod-Fabric/wiki/Crafting-Recipes)
-- [Origins Compatibility](https://github.com/ThatPreston/Mermod-Fabric/wiki/Compatibility#origins-compatibility)
-- [Figura Compatibility](https://github.com/ThatPreston/Mermod-Fabric/wiki/Compatibility#figura-compatibility)
-- [Configuration]()
+- [Mod Compatibility](https://github.com/ThatPreston/Mermod-Fabric/wiki/Compatibility)
